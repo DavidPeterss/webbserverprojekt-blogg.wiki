@@ -5,7 +5,7 @@ Tog tid att få igång Github med inloggning o.s.v. Har gjort databasen med anv�
 Nästa gång skall jag ta reda på hur jag ska göra med ID samt fundera över hur CSS:en skall se ut och fortsätta med 
 programmeringen. 
 
-**2019-02-07
+**2019-03-14
 Inloggning o.s.v är löst, har inte fått till posts på sidan och allting kraschar, behöver hjälp, snälla, det funkar inte. 
 Går på programmeringsklubben för att lösa det. Sedan blir det också redigering av användaren.
 
