@@ -9,3 +9,6 @@ programmeringen.
 Inloggning o.s.v är löst, har inte fått till posts på sidan och allting kraschar, behöver hjälp, snälla, det funkar inte. 
 Går på programmeringsklubben för att lösa det. Sedan blir det också redigering av användaren.
 
+**2019-03-17
+Lyckades med att göra inlägg, med en timestamp dessutom. 
+
